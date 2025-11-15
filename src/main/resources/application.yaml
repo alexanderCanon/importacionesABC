@@ -1,3 +1,16 @@
 spring:
   application:
     name: importaciones
+  datasource:
+    url: jdbc:postgresql://localhost:5432/importacionesabc
+    username: postgres
+    password: mysecretpassword
+
+  # Configuración de JPA y Hibernate (muy común)
+  jpa:
+    show-sql: true # Muestra las queries SQL en la consola (útil en desarrollo)
+    hibernate:
+      ddl-auto: update # update, create, create-drop, validate, none
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect

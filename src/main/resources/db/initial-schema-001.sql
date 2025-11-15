@@ -12,7 +12,7 @@ create table products (
 );
 
 create table movements (
-    movement_id serialY PRIMARY KEY,
+    movement_id serial PRIMARY KEY,
     sku VARCHAR(50) NOT NULL,
     supplier_id INT NULL, 
     movement_type VARCHAR(10) NOT NULL 
